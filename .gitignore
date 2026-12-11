@@ -106,3 +106,14 @@ kubeconfig.*
 # These rules are generic and may require adjustments
 # for individual projects.
 # ==========================================================
+
+# Dados locais sensíveis e artefatos
+.env
+*.key
+*.pem
+*.p12
+*.pfx
+*.sqlite3
+*.db
+__pycache__/
+.venv/

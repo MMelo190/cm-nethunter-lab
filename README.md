@@ -1,37 +1,13 @@
-# CM CyberOps — Public Project Template
+# CM NetHunter Lab
 
-Modelo institucional para projetos públicos, laboratórios acadêmicos e ferramentas desenvolvidas pela CM CyberOps.
+CM CyberOps mobile cybersecurity research documentation for the POCO X3 NFC (surya) and Motorola Moto G30 (caprip). This repository is **private** and documents historical research; it is not a certification of current device status.
 
-> **Atenção:** este repositório é um modelo. Substitua os textos de exemplo antes de publicar um projeto derivado.
+Work is limited to devices and networks owned by the operator or explicitly authorized. Third-party software and trademarks remain with their respective owners. No broad license is asserted for material whose ownership is unconfirmed.
 
-## Sobre o projeto
+- [Português](README.pt-BR.md)
+- [POCO X3 NFC](docs/poco-x3-nfc-surya/README.md)
+- [Moto G30](docs/moto-g30-caprip/README.md)
+- [Comparison and evidence status](docs/comparative-analysis/ESTADO-E-COMPARACAO.md)
+- [Official references](docs/references/REFERENCIAS.md)
 
-Descreva o objetivo, o problema abordado e os resultados esperados.
-
-## Ambiente e requisitos
-
-Informe sistemas operacionais, versões, equipamentos e dependências necessários.
-
-## Instalação e utilização
-
-Documente os procedimentos de instalação, configuração e execução.
-
-## Testes e validação
-
-Apresente testes reproduzíveis e resultados efetivamente verificados. Diferencie funcionalidades concluídas, experimentais e planejadas.
-
-## Documentação
-
-Organize procedimentos técnicos, referências oficiais e registros acadêmicos no diretório `docs/`.
-
-## Segurança e uso autorizado
-
-Os procedimentos são destinados a ambientes próprios ou expressamente autorizados. Não publique credenciais, dados pessoais, endereços de infraestrutura interna ou informações sensíveis.
-
-## Licença
-
-Defina uma licença apropriada antes da distribuição de código. Não presuma que componentes de terceiros possam ser redistribuídos livremente.
-
-## Créditos
-
-CM CyberOps — Pesquisa, desenvolvimento e defesa cibernética.
+No device changes, new wireless tests or reinstallation were performed for this documentation.
