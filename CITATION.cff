@@ -1,0 +1,12 @@
+cff-version: 1.2.0
+message: "Please cite this research documentation using the metadata below."
+title: "CM NetHunter Lab: Initial Research Release"
+type: software
+authors:
+  - family-names: "de Melo"
+    given-names: "Marcelo"
+    affiliation: "CM CyberOps"
+version: "0.1.0"
+url: "https://github.com/MMelo190/cm-nethunter-lab"
+repository-code: "https://github.com/MMelo190/cm-nethunter-lab"
+abstract: "Independent documentary research on Android mobile security, NetHunter editions, installer module layout, and evidence limits."
